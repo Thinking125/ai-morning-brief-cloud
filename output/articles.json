@@ -1,5 +1,152 @@
 [
   {
+    "title": "Building the next cognitive network",
+    "source": "MIT Technology Review",
+    "date": "2026-12-01T15:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+    "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.…"
+  },
+  {
+    "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
+    "source": "QbitAI",
+    "date": "2026-12-01T13:33:08+00:00",
+    "url": "https://www.qbitai.com/2026/12/514272.html",
+    "summary": "技术红利正在向建模之外的制作链条扩散。"
+  },
+  {
+    "title": "Securing the enterprise with AI detection and response",
+    "source": "MIT Technology Review",
+    "date": "2026-12-01T13:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+    "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed…"
+  },
+  {
+    "title": "Raising the stakes for enterprise networks with AI modernization",
+    "source": "MIT Technology Review",
+    "date": "2026-12-01T12:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+    "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As…"
+  },
+  {
+    "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+    "source": "QbitAI",
+    "date": "2026-12-01T10:30:08+00:00",
+    "url": "https://www.qbitai.com/2026/12/514239.html",
+    "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查"
+  },
+  {
+    "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+    "source": "MIT Technology Review",
+    "date": "2026-12-01T10:25:16+00:00",
+    "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+    "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who…"
+  },
+  {
+    "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+    "source": "QbitAI",
+    "date": "2026-12-01T09:39:13+00:00",
+    "url": "https://www.qbitai.com/2026/12/514193.html",
+    "summary": "用更少的Token，兑现更强的智能。"
+  },
+  {
+    "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+    "source": "QbitAI",
+    "date": "2026-12-01T09:25:58+00:00",
+    "url": "https://www.qbitai.com/2026/12/514133.html",
+    "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改"
+  },
+  {
+    "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+    "source": "QbitAI",
+    "date": "2026-12-01T05:02:59+00:00",
+    "url": "https://www.qbitai.com/2026/12/514127.html",
+    "summary": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划"
+  },
+  {
+    "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+    "source": "QbitAI",
+    "date": "2026-12-01T04:01:15+00:00",
+    "url": "https://www.qbitai.com/2026/12/514115.html",
+    "summary": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题"
+  },
+  {
+    "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+    "source": "QbitAI",
+    "date": "2026-12-01T03:45:57+00:00",
+    "url": "https://www.qbitai.com/2026/12/514071.html",
+    "summary": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场"
+  },
+  {
+    "title": "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…",
+    "source": "QbitAI",
+    "date": "2026-12-01T00:40:23+00:00",
+    "url": "https://www.qbitai.com/2026/12/514038.html",
+    "summary": "不必从头训模型"
+  },
+  {
+    "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
+    "source": "QbitAI",
+    "date": "2026-12-01T00:33:12+00:00",
+    "url": "https://www.qbitai.com/2026/12/514008.html",
+    "summary": "全球AI前沿研究，又盯上了游戏"
+  },
+  {
+    "title": "AI has helped crack the No. 1 problem in math. What now?",
+    "source": "MIT Technology Review",
+    "date": "2026-11-30T18:19:07+00:00",
+    "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in…"
+  },
+  {
+    "title": "How agents are reshaping software engineering",
+    "source": "Google AI",
+    "date": "2026-11-30T17:00:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt."
+  },
+  {
+    "title": "Here’s what you need to know about AI’s potential threat to encryption",
+    "source": "MIT Technology Review",
+    "date": "2026-11-30T16:40:30+00:00",
+    "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+    "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have…"
+  },
+  {
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "source": "Google AI",
+    "date": "2026-11-30T15:00:00+00:00",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
+  },
+  {
+    "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
+    "source": "QbitAI",
+    "date": "2026-11-30T14:43:33+00:00",
+    "url": "https://www.qbitai.com/2026/11/513962.html",
+    "summary": "11月28日，WISE2026商业之王大会在北京亦庄收官。"
+  },
+  {
+    "title": "Greater Zurich: A frontier lab for physical AI",
+    "source": "MIT Technology Review",
+    "date": "2026-11-30T13:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+    "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…"
+  },
+  {
+    "title": "AI learns from us. How can we learn from AI?",
+    "source": "MIT Technology Review",
+    "date": "2026-11-30T10:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+    "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…"
+  },
+  {
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "source": "OpenAI",
+    "date": "2026-11-30T08:00:00+00:00",
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
+  },
+  {
     "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
     "source": "QbitAI",
     "date": "2026-11-30T07:03:30+00:00",
@@ -40,6 +187,20 @@
     "date": "2026-11-30T00:41:41+00:00",
     "url": "https://www.qbitai.com/2026/11/513789.html",
     "summary": "原生货运物理AI"
+  },
+  {
+    "title": "People must remain in control of the future",
+    "source": "OpenAI",
+    "date": "2026-11-30T00:00:00+00:00",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
+  },
+  {
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "source": "OpenAI",
+    "date": "2026-11-30T00:00:00+00:00",
+    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav."
   },
   {
     "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
