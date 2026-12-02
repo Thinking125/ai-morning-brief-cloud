@@ -1,5 +1,61 @@
 [
   {
+    "title": "The demand for frontier intelligence",
+    "source": "OpenAI",
+    "date": "2026-12-02T20:00:00+00:00",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+  },
+  {
+    "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+    "source": "QbitAI",
+    "date": "2026-12-02T06:22:10+00:00",
+    "url": "https://www.qbitai.com/2026/12/514404.html",
+    "summary": "万亿参数，2200 Token/s"
+  },
+  {
+    "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+    "source": "QbitAI",
+    "date": "2026-12-02T06:04:44+00:00",
+    "url": "https://www.qbitai.com/2026/12/514400.html",
+    "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地"
+  },
+  {
+    "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
+    "source": "QbitAI",
+    "date": "2026-12-02T03:17:08+00:00",
+    "url": "https://www.qbitai.com/2026/12/514391.html",
+    "summary": "12月9日，锁定MEET2027智能未来大会"
+  },
+  {
+    "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
+    "source": "QbitAI",
+    "date": "2026-12-02T02:10:47+00:00",
+    "url": "https://www.qbitai.com/2026/12/514369.html",
+    "summary": "李斌：蔚来在国内还有翻倍空间"
+  },
+  {
+    "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+    "source": "QbitAI",
+    "date": "2026-12-02T00:05:16+00:00",
+    "url": "https://www.qbitai.com/2026/12/514331.html",
+    "summary": "明年要把72颗Rubin送进太空"
+  },
+  {
+    "title": "Bringing dots to more people in ChatGPT",
+    "source": "OpenAI",
+    "date": "2026-12-02T00:00:00+00:00",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
+  },
+  {
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "source": "OpenAI",
+    "date": "2026-12-01T16:30:00+00:00",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+  },
+  {
     "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
     "source": "QbitAI",
     "date": "2026-12-01T15:03:19+00:00",
