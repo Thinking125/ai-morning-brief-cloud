@@ -1,10 +1,150 @@
 [
   {
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "source": "Google AI",
+    "date": "2026-12-03T18:00:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "summary": "Mid-conversation instruction and tool changes preview"
+  },
+  {
+    "title": "The latest AI news we announced in November 2026",
+    "source": "Google AI",
+    "date": "2026-12-03T17:00:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates"
+  },
+  {
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "source": "OpenAI",
+    "date": "2026-12-03T14:00:00+00:00",
+    "url": "https://openai.com/business/customer-stories/intuit",
+    "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+  },
+  {
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "source": "Google AI",
+    "date": "2026-12-03T14:00:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right."
+  },
+  {
+    "title": "Rethinking governance for AI at scale",
+    "source": "MIT Technology Review",
+    "date": "2026-12-03T14:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+    "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…"
+  },
+  {
+    "title": "Building for two complementary modes of AI work",
+    "source": "MIT Technology Review",
+    "date": "2026-12-03T14:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+    "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…"
+  },
+  {
+    "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+    "source": "QbitAI",
+    "date": "2026-12-03T13:41:53+00:00",
+    "url": "https://www.qbitai.com/2026/12/514860.html",
+    "summary": ""
+  },
+  {
+    "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
+    "source": "QbitAI",
+    "date": "2026-12-03T13:39:44+00:00",
+    "url": "https://www.qbitai.com/2026/12/514845.html",
+    "summary": "奇点真的存在"
+  },
+  {
+    "title": "小鹏用世界模型搭建了一座虚拟城市：有时空记忆",
+    "source": "QbitAI",
+    "date": "2026-12-03T12:28:22+00:00",
+    "url": "https://www.qbitai.com/2026/12/514773.html",
+    "summary": "小鹏图灵世界模型完成重要升级"
+  },
+  {
+    "title": "How we measure alignment",
+    "source": "OpenAI",
+    "date": "2026-12-03T12:00:00+00:00",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
+  },
+  {
+    "title": "即梦再上SOTA模型！SeedAudio 1.5你把电影录音棚塞进模型里了吧…",
+    "source": "QbitAI",
+    "date": "2026-12-03T11:41:19+00:00",
+    "url": "https://www.qbitai.com/2026/12/514731.html",
+    "summary": "配乐、音效、对话全拿捏"
+  },
+  {
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "source": "OpenAI",
+    "date": "2026-12-03T08:00:00+00:00",
+    "url": "https://openai.com/business/customer-stories/pillsbury",
+    "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
+  },
+  {
+    "title": "登顶全国人气榜第一！盘一盘亦庄 OPC 超级派现场六大高光时刻",
+    "source": "QbitAI",
+    "date": "2026-12-03T07:58:57+00:00",
+    "url": "https://www.qbitai.com/2026/12/514618.html",
+    "summary": "北京亦庄OPC超级派暨iCAN2026全国总决赛圆满收官"
+  },
+  {
+    "title": "超40亿融资创纪录！OceanBase要破企业AI最难的「数据关」",
+    "source": "QbitAI",
+    "date": "2026-12-03T07:43:33+00:00",
+    "url": "https://www.qbitai.com/2026/12/514561.html",
+    "summary": "投后总估值有望超240亿元"
+  },
+  {
+    "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+    "source": "QbitAI",
+    "date": "2026-12-03T06:41:33+00:00",
+    "url": "https://www.qbitai.com/2026/12/514545.html",
+    "summary": "AI数据行业的游戏规则变了"
+  },
+  {
+    "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
+    "source": "QbitAI",
+    "date": "2026-12-03T06:05:26+00:00",
+    "url": "https://www.qbitai.com/2026/12/514540.html",
+    "summary": "魏牌迈向全动力布局"
+  },
+  {
+    "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
+    "source": "QbitAI",
+    "date": "2026-12-03T04:59:37+00:00",
+    "url": "https://www.qbitai.com/2026/12/514531.html",
+    "summary": "跻身300B量级第一梯队"
+  },
+  {
+    "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
+    "source": "QbitAI",
+    "date": "2026-12-03T02:25:05+00:00",
+    "url": "https://www.qbitai.com/2026/12/514527.html",
+    "summary": "异构智能计算联合实验室在浙江杭州正式揭牌"
+  },
+  {
     "title": "The demand for frontier intelligence",
     "source": "OpenAI",
     "date": "2026-12-02T20:00:00+00:00",
     "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
     "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+  },
+  {
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "source": "OpenAI",
+    "date": "2026-12-02T20:00:00+00:00",
+    "url": "https://openai.com/business/customer-stories/leave-a-nest",
+    "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
+  },
+  {
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "source": "OpenAI",
+    "date": "2026-12-02T08:00:00+00:00",
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
   },
   {
     "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
@@ -35,6 +175,13 @@
     "summary": "李斌：蔚来在国内还有翻倍空间"
   },
   {
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "source": "OpenAI",
+    "date": "2026-12-02T01:05:00+00:00",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
+  },
+  {
     "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
     "source": "QbitAI",
     "date": "2026-12-02T00:05:16+00:00",
@@ -47,6 +194,20 @@
     "date": "2026-12-02T00:00:00+00:00",
     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
     "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
+  },
+  {
+    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+    "source": "OpenAI",
+    "date": "2026-12-02T00:00:00+00:00",
+    "url": "https://openai.com/business/customer-stories/godaddy",
+    "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development."
+  },
+  {
+    "title": "Momentic builds software tests that adapt as products change",
+    "source": "OpenAI",
+    "date": "2026-12-02T00:00:00+00:00",
+    "url": "https://openai.com/business/customer-stories/momentic",
+    "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build."
   },
   {
     "title": "OpenAI and AWS expand partnership at re:Invent",
