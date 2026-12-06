@@ -1,5 +1,82 @@
 [
   {
+    "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+    "source": "QbitAI",
+    "date": "2026-12-06T04:13:24+00:00",
+    "url": "https://www.qbitai.com/2026/12/515599.html",
+    "summary": "Agent框架也有苦涩的教训"
+  },
+  {
+    "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+    "source": "QbitAI",
+    "date": "2026-12-06T04:01:42+00:00",
+    "url": "https://www.qbitai.com/2026/12/515585.html",
+    "summary": "皮衣换成了夹克，没变的是面临的危机。"
+  },
+  {
+    "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+    "source": "QbitAI",
+    "date": "2026-12-05T09:22:59+00:00",
+    "url": "https://www.qbitai.com/2026/12/515552.html",
+    "summary": "循环放进编码器，真的更有用吗？"
+  },
+  {
+    "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+    "source": "QbitAI",
+    "date": "2026-12-05T09:19:34+00:00",
+    "url": "https://www.qbitai.com/2026/12/515539.html",
+    "summary": "Anthropic公开历代Claude训练底牌"
+  },
+  {
+    "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+    "source": "QbitAI",
+    "date": "2026-12-05T09:13:19+00:00",
+    "url": "https://www.qbitai.com/2026/12/515519.html",
+    "summary": "1999年，Agent就得有记忆了"
+  },
+  {
+    "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+    "source": "QbitAI",
+    "date": "2026-12-05T09:05:18+00:00",
+    "url": "https://www.qbitai.com/2026/12/515507.html",
+    "summary": "两条技术路线，寻找四维空间的反例"
+  },
+  {
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "source": "OpenAI",
+    "date": "2026-12-05T09:00:00+00:00",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+  },
+  {
+    "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+    "source": "QbitAI",
+    "date": "2026-12-05T07:43:14+00:00",
+    "url": "https://www.qbitai.com/2026/12/515458.html",
+    "summary": "MiniCPM5-15B-A2.5B，了解一下~"
+  },
+  {
+    "title": "最新研究：失眠怕不是缺维D了",
+    "source": "QbitAI",
+    "date": "2026-12-05T05:18:55+00:00",
+    "url": "https://www.qbitai.com/2026/12/515422.html",
+    "summary": "想睡个好觉，原来咱还得关心下维D补的够不够。"
+  },
+  {
+    "title": "Claude之父：黄仁勋是个贪婪的人",
+    "source": "QbitAI",
+    "date": "2026-12-05T05:16:43+00:00",
+    "url": "https://www.qbitai.com/2026/12/515393.html",
+    "summary": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。"
+  },
+  {
+    "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+    "source": "QbitAI",
+    "date": "2026-12-05T05:13:53+00:00",
+    "url": "https://www.qbitai.com/2026/12/515122.html",
+    "summary": "机器的身体可以被丢进火炉，但本事得留下来。"
+  },
+  {
     "title": "Expanding AI access for California’s public servants",
     "source": "OpenAI",
     "date": "2026-12-04T16:00:00+00:00",
@@ -214,7 +291,7 @@
     "source": "OpenAI",
     "date": "2026-12-02T08:00:00+00:00",
     "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
   },
   {
     "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
