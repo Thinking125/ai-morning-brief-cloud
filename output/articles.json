@@ -1,5 +1,96 @@
 [
   {
+    "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
+    "source": "QbitAI",
+    "date": "2026-12-08T08:12:21+00:00",
+    "url": "https://www.qbitai.com/2026/12/515980.html",
+    "summary": "守护从终端到边缘的核心数据资产"
+  },
+  {
+    "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+    "source": "QbitAI",
+    "date": "2026-12-08T05:59:40+00:00",
+    "url": "https://www.qbitai.com/2026/12/515954.html",
+    "summary": "87美元搓出复杂3D大作"
+  },
+  {
+    "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+    "source": "QbitAI",
+    "date": "2026-12-08T02:58:28+00:00",
+    "url": "https://www.qbitai.com/2026/12/515936.html",
+    "summary": "光合智能物理 AI 引擎，重构算力基础设施“确定性”"
+  },
+  {
+    "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
+    "source": "QbitAI",
+    "date": "2026-12-08T02:51:50+00:00",
+    "url": "https://www.qbitai.com/2026/12/515917.html",
+    "summary": "45秒直出、70个全模态参考"
+  },
+  {
+    "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+    "source": "QbitAI",
+    "date": "2026-12-08T02:50:12+00:00",
+    "url": "https://www.qbitai.com/2026/12/515914.html",
+    "summary": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide"
+  },
+  {
+    "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
+    "source": "QbitAI",
+    "date": "2026-12-08T02:39:47+00:00",
+    "url": "https://www.qbitai.com/2026/12/515904.html",
+    "summary": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作"
+  },
+  {
+    "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
+    "source": "QbitAI",
+    "date": "2026-12-08T02:34:04+00:00",
+    "url": "https://www.qbitai.com/2026/12/515899.html",
+    "summary": "比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长"
+  },
+  {
+    "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+    "source": "QbitAI",
+    "date": "2026-12-08T01:01:02+00:00",
+    "url": "https://www.qbitai.com/2026/12/515891.html",
+    "summary": "做出“影像云平台+大模型”长期运营新模式"
+  },
+  {
+    "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
+    "source": "QbitAI",
+    "date": "2026-12-08T00:50:07+00:00",
+    "url": "https://www.qbitai.com/2026/12/515883.html",
+    "summary": "MiniMax M4还在发力"
+  },
+  {
+    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+    "source": "MIT Technology Review",
+    "date": "2026-12-07T18:28:21+00:00",
+    "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…"
+  },
+  {
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "source": "Google AI",
+    "date": "2026-12-07T18:00:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "summary": "Abstract intersecting boxes"
+  },
+  {
+    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+    "source": "MIT Technology Review",
+    "date": "2026-12-07T11:21:08+00:00",
+    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+    "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…"
+  },
+  {
+    "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
+    "source": "QbitAI",
+    "date": "2026-12-07T10:21:18+00:00",
+    "url": "https://www.qbitai.com/2026/12/515849.html",
+    "summary": "20万用户验证、覆盖29省招录库"
+  },
+  {
     "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
     "source": "QbitAI",
     "date": "2026-12-07T06:21:22+00:00",
