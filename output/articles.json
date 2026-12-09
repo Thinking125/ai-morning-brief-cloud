@@ -1,5 +1,103 @@
 [
   {
+    "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
+    "source": "QbitAI",
+    "date": "2026-12-09T10:02:40+00:00",
+    "url": "https://www.qbitai.com/2026/12/516185.html",
+    "summary": "构建智能的前沿，以及用智能去构建的前沿"
+  },
+  {
+    "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+    "source": "QbitAI",
+    "date": "2026-12-09T09:56:30+00:00",
+    "url": "https://www.qbitai.com/2026/12/516163.html",
+    "summary": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。"
+  },
+  {
+    "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+    "source": "QbitAI",
+    "date": "2026-12-09T09:03:07+00:00",
+    "url": "https://www.qbitai.com/2026/12/516148.html",
+    "summary": "全球大模型代码能力强弱分化明显"
+  },
+  {
+    "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
+    "source": "QbitAI",
+    "date": "2026-12-09T08:49:09+00:00",
+    "url": "https://www.qbitai.com/2026/12/516144.html",
+    "summary": "代码能力专项TOP10 国模仅剩MiniMax M4"
+  },
+  {
+    "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+    "source": "QbitAI",
+    "date": "2026-12-09T08:26:20+00:00",
+    "url": "https://www.qbitai.com/2026/12/516116.html",
+    "summary": "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中"
+  },
+  {
+    "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+    "source": "QbitAI",
+    "date": "2026-12-09T06:37:56+00:00",
+    "url": "https://www.qbitai.com/2026/12/516096.html",
+    "summary": "MEET2027智能未来大会"
+  },
+  {
+    "title": "千问创作上线HappyWan，首次生成限时免费",
+    "source": "QbitAI",
+    "date": "2026-12-09T02:36:50+00:00",
+    "url": "https://www.qbitai.com/2026/12/516091.html",
+    "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan"
+  },
+  {
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "source": "OpenAI",
+    "date": "2026-12-08T18:00:00+00:00",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+  },
+  {
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "source": "Google AI",
+    "date": "2026-12-08T17:00:00+00:00",
+    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new."
+  },
+  {
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "source": "Google AI",
+    "date": "2026-12-08T17:00:00+00:00",
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details."
+  },
+  {
+    "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+    "source": "MIT Technology Review",
+    "date": "2026-12-08T17:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+    "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…"
+  },
+  {
+    "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+    "source": "QbitAI",
+    "date": "2026-12-08T15:42:49+00:00",
+    "url": "https://www.qbitai.com/2026/12/516051.html",
+    "summary": "把中国智算实战经验带向全球"
+  },
+  {
+    "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+    "source": "QbitAI",
+    "date": "2026-12-08T15:31:18+00:00",
+    "url": "https://www.qbitai.com/2026/12/516032.html",
+    "summary": "站到人与AI第一次交换意图的入口"
+  },
+  {
+    "title": "倒计时1天！明天一起MEET2027！",
+    "source": "QbitAI",
+    "date": "2026-12-08T10:33:26+00:00",
+    "url": "https://www.qbitai.com/2026/12/515992.html",
+    "summary": "就在明天，不见不散！"
+  },
+  {
     "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
     "source": "QbitAI",
     "date": "2026-12-08T08:12:21+00:00",
@@ -7,11 +105,25 @@
     "summary": "守护从终端到边缘的核心数据资产"
   },
   {
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "source": "OpenAI",
+    "date": "2026-12-08T08:00:00+00:00",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
+  },
+  {
     "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
     "source": "QbitAI",
     "date": "2026-12-08T05:59:40+00:00",
     "url": "https://www.qbitai.com/2026/12/515954.html",
     "summary": "87美元搓出复杂3D大作"
+  },
+  {
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "source": "OpenAI",
+    "date": "2026-12-08T05:00:00+00:00",
+    "url": "https://openai.com/index/millennium-expands-openai-access",
+    "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
   },
   {
     "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
