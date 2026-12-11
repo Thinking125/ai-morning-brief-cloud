@@ -1,10 +1,115 @@
 [
   {
+    "title": "New updates to SynthID Detector",
+    "source": "Google AI",
+    "date": "2026-12-10T17:00:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
+  },
+  {
+    "title": "Playground is expanding to more countries and languages around the world.",
+    "source": "Google AI",
+    "date": "2026-12-10T17:00:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+    "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new."
+  },
+  {
+    "title": "Search Live adds new visual responses for your voice conversations.",
+    "source": "Google AI",
+    "date": "2026-12-10T17:00:00+00:00",
+    "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+    "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details."
+  },
+  {
+    "title": "Our work with the Farm Bureau to support U.S. farmers",
+    "source": "Google AI",
+    "date": "2026-12-10T16:00:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+    "summary": "A barn in a grass field"
+  },
+  {
+    "title": "Investing in San Francisco",
+    "source": "OpenAI",
+    "date": "2026-12-10T15:00:00+00:00",
+    "url": "https://openai.com/index/investing-in-san-francisco-housing",
+    "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
+  },
+  {
     "title": "Honoring human rights defenders",
     "source": "OpenAI",
     "date": "2026-12-10T14:00:00+00:00",
     "url": "https://openai.com/index/honoring-human-rights-defenders",
     "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
+  },
+  {
+    "title": "Additional privacy information for Australian users",
+    "source": "OpenAI",
+    "date": "2026-12-10T12:00:00+00:00",
+    "url": "https://openai.com/policies/au-privacy-information",
+    "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
+  },
+  {
+    "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+    "source": "QbitAI",
+    "date": "2026-12-10T10:39:10+00:00",
+    "url": "https://www.qbitai.com/2026/12/516410.html",
+    "summary": "激辩Agent时代"
+  },
+  {
+    "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
+    "source": "QbitAI",
+    "date": "2026-12-10T09:09:23+00:00",
+    "url": "https://www.qbitai.com/2026/12/516403.html",
+    "summary": "奖金和新股票也暂停了"
+  },
+  {
+    "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+    "source": "QbitAI",
+    "date": "2026-12-10T08:54:39+00:00",
+    "url": "https://www.qbitai.com/2026/12/516393.html",
+    "summary": "触觉训练数据暴涨近10倍"
+  },
+  {
+    "title": "Reconstructing molecular structures with AI",
+    "source": "OpenAI",
+    "date": "2026-12-10T08:00:00+00:00",
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
+  },
+  {
+    "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+    "source": "QbitAI",
+    "date": "2026-12-10T07:23:45+00:00",
+    "url": "https://www.qbitai.com/2026/12/516330.html",
+    "summary": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办"
+  },
+  {
+    "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
+    "source": "QbitAI",
+    "date": "2026-12-10T07:10:13+00:00",
+    "url": "https://www.qbitai.com/2026/12/516326.html",
+    "summary": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组"
+  },
+  {
+    "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
+    "source": "QbitAI",
+    "date": "2026-12-10T06:13:21+00:00",
+    "url": "https://www.qbitai.com/2026/12/516318.html",
+    "summary": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办"
+  },
+  {
+    "title": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
+    "source": "QbitAI",
+    "date": "2026-12-10T06:07:23+00:00",
+    "url": "https://www.qbitai.com/2026/12/516312.html",
+    "summary": "一句话，说给全世界听。"
+  },
+  {
+    "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+    "source": "QbitAI",
+    "date": "2026-12-10T03:56:41+00:00",
+    "url": "https://www.qbitai.com/2026/12/516244.html",
+    "summary": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了."
   },
   {
     "title": "Try your Google AI Ultra plan in eligible coding agents",
