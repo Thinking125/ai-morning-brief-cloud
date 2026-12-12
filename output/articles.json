@@ -1,5 +1,96 @@
 [
   {
+    "title": "Introducing GPT‑6.3 Astra",
+    "source": "OpenAI",
+    "date": "2026-12-11T19:00:00+00:00",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+  },
+  {
+    "title": "Why dim software factories are the way forward",
+    "source": "MIT Technology Review",
+    "date": "2026-12-11T18:23:07+00:00",
+    "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+    "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…"
+  },
+  {
+    "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+    "source": "QbitAI",
+    "date": "2026-12-11T14:12:47+00:00",
+    "url": "https://www.qbitai.com/2026/12/516661.html",
+    "summary": "两款语音模型，一并放送"
+  },
+  {
+    "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+    "source": "QbitAI",
+    "date": "2026-12-11T13:53:48+00:00",
+    "url": "https://www.qbitai.com/2026/12/516571.html",
+    "summary": "SenseNova Realita"
+  },
+  {
+    "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+    "source": "QbitAI",
+    "date": "2026-12-11T10:59:39+00:00",
+    "url": "https://www.qbitai.com/2026/12/516558.html",
+    "summary": "“部分前沿研究能力超出预期”"
+  },
+  {
+    "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+    "source": "QbitAI",
+    "date": "2026-12-11T08:36:54+00:00",
+    "url": "https://www.qbitai.com/2026/12/516554.html",
+    "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》"
+  },
+  {
+    "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
+    "source": "QbitAI",
+    "date": "2026-12-11T08:31:46+00:00",
+    "url": "https://www.qbitai.com/2026/12/516549.html",
+    "summary": "攻坚整机推理、端云协同与内生安全三道关"
+  },
+  {
+    "title": "刚刚，OpenAI被曝解散了数学团队",
+    "source": "QbitAI",
+    "date": "2026-12-11T05:29:48+00:00",
+    "url": "https://www.qbitai.com/2026/12/516523.html",
+    "summary": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！"
+  },
+  {
+    "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
+    "source": "QbitAI",
+    "date": "2026-12-11T02:50:22+00:00",
+    "url": "https://www.qbitai.com/2026/12/516515.html",
+    "summary": "接入1.5万插件"
+  },
+  {
+    "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
+    "source": "QbitAI",
+    "date": "2026-12-11T02:35:21+00:00",
+    "url": "https://www.qbitai.com/2026/12/516501.html",
+    "summary": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域"
+  },
+  {
+    "title": "智己压轴旗舰33.98万开卖，后轮转向也能交给AI了",
+    "source": "QbitAI",
+    "date": "2026-12-11T01:44:17+00:00",
+    "url": "https://www.qbitai.com/2026/12/516470.html",
+    "summary": "全系标配3颗激光雷达+英伟达Thor"
+  },
+  {
+    "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027",
+    "source": "QbitAI",
+    "date": "2026-12-11T01:35:42+00:00",
+    "url": "https://www.qbitai.com/2026/12/516452.html",
+    "summary": "通用智能正在从屏幕走向物理世界"
+  },
+  {
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "source": "OpenAI",
+    "date": "2026-12-11T00:00:00+00:00",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
+  },
+  {
     "title": "New updates to SynthID Detector",
     "source": "Google AI",
     "date": "2026-12-10T17:00:00+00:00",
