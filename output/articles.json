@@ -1,5 +1,82 @@
 [
   {
+    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+    "source": "MIT Technology Review",
+    "date": "2026-12-14T10:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+    "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…"
+  },
+  {
+    "title": "2万+大学生涌入CANN开源社区搞开发",
+    "source": "QbitAI",
+    "date": "2026-12-14T08:29:25+00:00",
+    "url": "https://www.qbitai.com/2026/12/517230.html",
+    "summary": "调库侠的尽头是手搓算子"
+  },
+  {
+    "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
+    "source": "QbitAI",
+    "date": "2026-12-14T07:38:20+00:00",
+    "url": "https://www.qbitai.com/2026/12/517224.html",
+    "summary": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。"
+  },
+  {
+    "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
+    "source": "QbitAI",
+    "date": "2026-12-14T07:28:29+00:00",
+    "url": "https://www.qbitai.com/2026/12/517194.html",
+    "summary": "“智效比”是模型落地的关键"
+  },
+  {
+    "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
+    "source": "QbitAI",
+    "date": "2026-12-14T07:27:50+00:00",
+    "url": "https://www.qbitai.com/2026/12/517193.html",
+    "summary": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资"
+  },
+  {
+    "title": "全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
+    "source": "QbitAI",
+    "date": "2026-12-14T07:20:58+00:00",
+    "url": "https://www.qbitai.com/2026/12/517161.html",
+    "summary": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。"
+  },
+  {
+    "title": "RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027",
+    "source": "QbitAI",
+    "date": "2026-12-14T07:10:12+00:00",
+    "url": "https://www.qbitai.com/2026/12/517135.html",
+    "summary": "Infra要从GPU Maxxing转向Token Maxxing"
+  },
+  {
+    "title": "刚刚，TRAE上线Agent Team：打工人的三省六部",
+    "source": "QbitAI",
+    "date": "2026-12-14T06:40:07+00:00",
+    "url": "https://www.qbitai.com/2026/12/517110.html",
+    "summary": "告别Session牢笼"
+  },
+  {
+    "title": "华为托举，玛莎拉蒂借“尊界”重新豪华",
+    "source": "QbitAI",
+    "date": "2026-12-14T06:10:51+00:00",
+    "url": "https://www.qbitai.com/2026/12/517059.html",
+    "summary": "新车国内直接挂“尊界”标"
+  },
+  {
+    "title": "网易有道张艺：AI产品竞争正在向意图入口前移，语音交互将在未来两三年迎来关键拐点｜MEET2027",
+    "source": "QbitAI",
+    "date": "2026-12-14T04:51:49+00:00",
+    "url": "https://www.qbitai.com/2026/12/517036.html",
+    "summary": "让Agent主动适应人的习惯"
+  },
+  {
+    "title": "即梦桌面端重磅上线，携手英特尔、联想，告别卡顿与无效等待",
+    "source": "QbitAI",
+    "date": "2026-12-14T04:36:32+00:00",
+    "url": "https://www.qbitai.com/2026/12/517024.html",
+    "summary": "短剧与影像创作，持续拓展新的表达空间。创作者期待更顺畅的工作方式，把重心更多留给故事与画面本身。"
+  },
+  {
     "title": "Qwen-SVG离大谱，连声音都能Coding了",
     "source": "QbitAI",
     "date": "2026-12-12T06:51:10+00:00",
