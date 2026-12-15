@@ -1,5 +1,173 @@
 [
   {
+    "title": "The judgement bubble",
+    "source": "OpenAI",
+    "date": "2026-12-15T18:00:00+00:00",
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+  },
+  {
+    "title": "Dynamic Weird Machine Programming",
+    "source": "OpenAI",
+    "date": "2026-12-15T18:00:00+00:00",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+  },
+  {
+    "title": "A more helpful creative agent in Google Flow",
+    "source": "Google AI",
+    "date": "2026-12-15T18:00:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "summary": "a video showing the flow launch film"
+  },
+  {
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "source": "Google AI",
+    "date": "2026-12-15T17:30:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+    "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
+  },
+  {
+    "title": "How scientists really use AI, according to new data",
+    "source": "Google AI",
+    "date": "2026-12-15T15:00:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+    "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”"
+  },
+  {
+    "title": "3 things we learned from 60 million AI interactions",
+    "source": "Google AI",
+    "date": "2026-12-15T14:00:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+    "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G"
+  },
+  {
+    "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+    "source": "QbitAI",
+    "date": "2026-12-15T13:06:02+00:00",
+    "url": "https://www.qbitai.com/2026/12/517454.html",
+    "summary": "商汤SenseNova 6.9 Flash"
+  },
+  {
+    "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+    "source": "QbitAI",
+    "date": "2026-12-15T11:05:05+00:00",
+    "url": "https://www.qbitai.com/2026/12/517395.html",
+    "summary": "世界模型不必二选一，群核开始批量生产机器人训练教材。"
+  },
+  {
+    "title": "国产超节点，“旗舰”来了！",
+    "source": "QbitAI",
+    "date": "2026-12-15T10:59:50+00:00",
+    "url": "https://www.qbitai.com/2026/12/517388.html",
+    "summary": "单柜192卡全互连"
+  },
+  {
+    "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+    "source": "QbitAI",
+    "date": "2026-12-15T09:41:45+00:00",
+    "url": "https://www.qbitai.com/2026/12/517377.html",
+    "summary": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。"
+  },
+  {
+    "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
+    "source": "QbitAI",
+    "date": "2026-12-15T08:49:21+00:00",
+    "url": "https://www.qbitai.com/2026/12/517350.html",
+    "summary": ""
+  },
+  {
+    "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
+    "source": "QbitAI",
+    "date": "2026-12-15T08:30:13+00:00",
+    "url": "https://www.qbitai.com/2026/12/517336.html",
+    "summary": "真机闭环决策迈入亚秒级"
+  },
+  {
+    "title": "AI taught robots to think. Now they need to learn to move.",
+    "source": "MIT Technology Review",
+    "date": "2026-12-15T08:24:23+00:00",
+    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+    "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…"
+  },
+  {
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "source": "OpenAI",
+    "date": "2026-12-15T08:00:00+00:00",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
+  },
+  {
+    "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
+    "source": "QbitAI",
+    "date": "2026-12-15T07:36:40+00:00",
+    "url": "https://www.qbitai.com/2026/12/517316.html",
+    "summary": "刚官宣超亿元融资就交卷"
+  },
+  {
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "source": "OpenAI",
+    "date": "2026-12-15T06:00:00+00:00",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
+  },
+  {
+    "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
+    "source": "QbitAI",
+    "date": "2026-12-15T05:58:57+00:00",
+    "url": "https://www.qbitai.com/2026/12/517305.html",
+    "summary": "给出AI走出手机的新方向"
+  },
+  {
+    "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
+    "source": "QbitAI",
+    "date": "2026-12-15T04:17:01+00:00",
+    "url": "https://www.qbitai.com/2026/12/517293.html",
+    "summary": "Param3DBench：面向编程智能体的参数化三维资产评测体系"
+  },
+  {
+    "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
+    "source": "QbitAI",
+    "date": "2026-12-15T01:58:15+00:00",
+    "url": "https://www.qbitai.com/2026/12/517263.html",
+    "summary": "AI动作戏迈入专业影视级"
+  },
+  {
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "source": "OpenAI",
+    "date": "2026-12-14T20:00:00+00:00",
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
+  },
+  {
+    "title": "We might be easier to clone than we think",
+    "source": "MIT Technology Review",
+    "date": "2026-12-14T18:07:49+00:00",
+    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…"
+  },
+  {
+    "title": "Meet Skydive",
+    "source": "OpenAI",
+    "date": "2026-12-14T18:00:00+00:00",
+    "url": "https://openai.com/index/meet-skydive",
+    "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+  },
+  {
+    "title": "Is insurance the answer?",
+    "source": "OpenAI",
+    "date": "2026-12-14T18:00:00+00:00",
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
+  },
+  {
+    "title": "Preserving human understanding in the age of superintelligence",
+    "source": "OpenAI",
+    "date": "2026-12-14T12:00:00+00:00",
+    "url": "https://openai.com/index/preserving-human-understanding",
+    "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
+  },
+  {
     "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
     "source": "MIT Technology Review",
     "date": "2026-12-14T10:00:00+00:00",
@@ -75,6 +243,27 @@
     "date": "2026-12-14T04:36:32+00:00",
     "url": "https://www.qbitai.com/2026/12/517024.html",
     "summary": "短剧与影像创作，持续拓展新的表达空间。创作者期待更顺畅的工作方式，把重心更多留给故事与画面本身。"
+  },
+  {
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "source": "OpenAI",
+    "date": "2026-12-14T00:00:00+00:00",
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
+  },
+  {
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "source": "OpenAI",
+    "date": "2026-12-14T00:00:00+00:00",
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
+  },
+  {
+    "title": "How teams across MIXI build software with Codex",
+    "source": "OpenAI",
+    "date": "2026-12-14T00:00:00+00:00",
+    "url": "https://openai.com/business/customer-stories/mixi-codex",
+    "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week."
   },
   {
     "title": "2026年度AI十大趋势发布｜量子位智库",
