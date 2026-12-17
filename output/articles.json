@@ -1,10 +1,101 @@
 [
   {
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "source": "Google AI",
+    "date": "2026-12-16T16:00:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "summary": "Gemini Titanium logo on a metallic blue background"
+  },
+  {
+    "title": "Bots have taken over the internet. The data confirms it",
+    "source": "MIT Technology Review",
+    "date": "2026-12-16T14:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+    "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…"
+  },
+  {
+    "title": "Modernizing enterprise infrastructure for AI",
+    "source": "MIT Technology Review",
+    "date": "2026-12-16T13:30:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+    "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…"
+  },
+  {
+    "title": "Making data security an advantage in the AI era",
+    "source": "MIT Technology Review",
+    "date": "2026-12-16T13:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+    "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…"
+  },
+  {
+    "title": "李连杰，已经在用Seedance 2.6了！",
+    "source": "QbitAI",
+    "date": "2026-12-16T10:43:47+00:00",
+    "url": "https://www.qbitai.com/2026/12/517567.html",
+    "summary": "用上了5年前的芯片"
+  },
+  {
+    "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+    "source": "QbitAI",
+    "date": "2026-12-16T10:42:32+00:00",
+    "url": "https://www.qbitai.com/2026/12/517585.html",
+    "summary": "早4个月的RabbitVis：能拆122层，还省一半钱"
+  },
+  {
+    "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+    "source": "QbitAI",
+    "date": "2026-12-16T09:43:28+00:00",
+    "url": "https://www.qbitai.com/2026/12/517538.html",
+    "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。"
+  },
+  {
+    "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+    "source": "QbitAI",
+    "date": "2026-12-16T07:33:27+00:00",
+    "url": "https://www.qbitai.com/2026/12/517531.html",
+    "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1"
+  },
+  {
+    "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+    "source": "QbitAI",
+    "date": "2026-12-16T07:17:20+00:00",
+    "url": "https://www.qbitai.com/2026/12/517527.html",
+    "summary": "多场景交互AI硬件解决方案发布"
+  },
+  {
+    "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+    "source": "QbitAI",
+    "date": "2026-12-16T01:45:06+00:00",
+    "url": "https://www.qbitai.com/2026/12/517519.html",
+    "summary": "怎么开的？没准你也能自己搓一个"
+  },
+  {
+    "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+    "source": "QbitAI",
+    "date": "2026-12-16T01:18:27+00:00",
+    "url": "https://www.qbitai.com/2026/12/517511.html",
+    "summary": "“每瓦吞吐量就是收入。”"
+  },
+  {
+    "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
+    "source": "QbitAI",
+    "date": "2026-12-16T00:30:35+00:00",
+    "url": "https://www.qbitai.com/2026/12/517503.html",
+    "summary": "重塑算力分配"
+  },
+  {
     "title": "How Deutsche Telekom turns conversation into connection",
     "source": "OpenAI",
     "date": "2026-12-16T00:00:00+00:00",
     "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
     "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+  },
+  {
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "source": "OpenAI",
+    "date": "2026-12-16T00:00:00+00:00",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
   },
   {
     "title": "The judgement bubble",
