@@ -1,5 +1,117 @@
 [
   {
+    "title": "Global post-election report",
+    "source": "OpenAI",
+    "date": "2026-12-17T17:00:00+00:00",
+    "url": "https://openai.com/index/global-post-election-report",
+    "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+  },
+  {
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "source": "Google AI",
+    "date": "2026-12-17T17:00:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "summary": "EmbeddingGemma for Biomedicine"
+  },
+  {
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "source": "Google AI",
+    "date": "2026-12-17T17:00:00+00:00",
+    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
+  },
+  {
+    "title": "What artists taught us about creative tools in 2026",
+    "source": "Google AI",
+    "date": "2026-12-17T14:00:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+    "summary": "Scrolling collage of various artistic works"
+  },
+  {
+    "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+    "source": "QbitAI",
+    "date": "2026-12-17T11:50:19+00:00",
+    "url": "https://www.qbitai.com/2026/12/517829.html",
+    "summary": "跨本体跨任务零样本泛化"
+  },
+  {
+    "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+    "source": "QbitAI",
+    "date": "2026-12-17T11:48:44+00:00",
+    "url": "https://www.qbitai.com/2026/12/517821.html",
+    "summary": "24小时AI自主科研系统，完全开源"
+  },
+  {
+    "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+    "source": "QbitAI",
+    "date": "2026-12-17T10:54:26+00:00",
+    "url": "https://www.qbitai.com/2026/12/517805.html",
+    "summary": "国产算力生态迎来新变量"
+  },
+  {
+    "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+    "source": "QbitAI",
+    "date": "2026-12-17T10:00:11+00:00",
+    "url": "https://www.qbitai.com/2026/12/517786.html",
+    "summary": "威云创达以空间智能与异构算力底座支撑物理AI落地"
+  },
+  {
+    "title": "AIROB消费级四足机器人Brio首次公开亮相",
+    "source": "QbitAI",
+    "date": "2026-12-17T09:49:46+00:00",
+    "url": "https://www.qbitai.com/2026/12/517780.html",
+    "summary": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相"
+  },
+  {
+    "title": "These 10 charts show what changed in AI in 2026",
+    "source": "MIT Technology Review",
+    "date": "2026-12-17T09:40:09+00:00",
+    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+    "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…"
+  },
+  {
+    "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
+    "source": "QbitAI",
+    "date": "2026-12-17T09:34:39+00:00",
+    "url": "https://www.qbitai.com/2026/12/517765.html",
+    "summary": ""
+  },
+  {
+    "title": "762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？",
+    "source": "QbitAI",
+    "date": "2026-12-17T07:50:00+00:00",
+    "url": "https://www.qbitai.com/2026/12/517698.html",
+    "summary": "亚马逊云科技提出「纵深信任」"
+  },
+  {
+    "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
+    "source": "QbitAI",
+    "date": "2026-12-17T06:04:03+00:00",
+    "url": "https://www.qbitai.com/2026/12/517693.html",
+    "summary": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子"
+  },
+  {
+    "title": "覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力",
+    "source": "QbitAI",
+    "date": "2026-12-17T05:39:59+00:00",
+    "url": "https://www.qbitai.com/2026/12/517687.html",
+    "summary": "AI 搜索产品 AnySearch 宣布代码搜索能力全面升级"
+  },
+  {
+    "title": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
+    "source": "QbitAI",
+    "date": "2026-12-17T03:24:00+00:00",
+    "url": "https://www.qbitai.com/2026/12/517675.html",
+    "summary": "内部盲测显示，Hy Image3.5较上一代Hy Image3.5 preview综合能力提升超过30%"
+  },
+  {
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "source": "OpenAI",
+    "date": "2026-12-17T00:00:00+00:00",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+  },
+  {
     "title": "Advancing frontier cyber defense with Gemini Titanium",
     "source": "Google AI",
     "date": "2026-12-16T16:00:00+00:00",
