@@ -1,5 +1,103 @@
 [
   {
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "source": "Google AI",
+    "date": "2026-12-18T16:00:00+00:00",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
+  },
+  {
+    "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
+    "source": "QbitAI",
+    "date": "2026-12-18T14:40:25+00:00",
+    "url": "https://www.qbitai.com/2026/12/517984.html",
+    "summary": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一"
+  },
+  {
+    "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+    "source": "QbitAI",
+    "date": "2026-12-18T13:33:17+00:00",
+    "url": "https://www.qbitai.com/2026/12/517972.html",
+    "summary": "大Bench理论是对的"
+  },
+  {
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "source": "OpenAI",
+    "date": "2026-12-18T11:30:00+00:00",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+  },
+  {
+    "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+    "source": "QbitAI",
+    "date": "2026-12-18T09:38:37+00:00",
+    "url": "https://www.qbitai.com/2026/12/517873.html",
+    "summary": ""
+  },
+  {
+    "title": "对话陈安妮：搞破产了都要做仿生Agent",
+    "source": "QbitAI",
+    "date": "2026-12-18T09:38:27+00:00",
+    "url": "https://www.qbitai.com/2026/12/517876.html",
+    "summary": "Livo要做仿生大脑。"
+  },
+  {
+    "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+    "source": "QbitAI",
+    "date": "2026-12-18T09:32:41+00:00",
+    "url": "https://www.qbitai.com/2026/12/517864.html",
+    "summary": "还是算力的问题"
+  },
+  {
+    "title": "How we built Intelligent UI in ChatGPT",
+    "source": "OpenAI",
+    "date": "2026-12-18T08:00:00+00:00",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+  },
+  {
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "source": "OpenAI",
+    "date": "2026-12-18T08:00:00+00:00",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
+  },
+  {
+    "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
+    "source": "QbitAI",
+    "date": "2026-12-18T00:55:23+00:00",
+    "url": "https://www.qbitai.com/2026/12/517852.html",
+    "summary": "还能兼容92号汽油"
+  },
+  {
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "source": "OpenAI",
+    "date": "2026-12-18T00:00:00+00:00",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+  },
+  {
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "source": "OpenAI",
+    "date": "2026-12-18T00:00:00+00:00",
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
+  },
+  {
+    "title": "Market beyond your means",
+    "source": "OpenAI",
+    "date": "2026-12-18T00:00:00+00:00",
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
+  },
+  {
+    "title": "From better models to faster inference with Etched",
+    "source": "OpenAI",
+    "date": "2026-12-18T00:00:00+00:00",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+  },
+  {
     "title": "Global post-election report",
     "source": "OpenAI",
     "date": "2026-12-17T17:00:00+00:00",
