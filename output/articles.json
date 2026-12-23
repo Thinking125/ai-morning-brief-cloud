@@ -1,5 +1,89 @@
 [
   {
+    "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
+    "source": "QbitAI",
+    "date": "2026-12-23T04:46:10+00:00",
+    "url": "https://www.qbitai.com/2026/12/518942.html",
+    "summary": "摩尔线程将于12月29日至30日在北京举行MUSA开发者大会"
+  },
+  {
+    "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+    "source": "QbitAI",
+    "date": "2026-12-23T00:07:51+00:00",
+    "url": "https://www.qbitai.com/2026/12/518900.html",
+    "summary": "“已经一年没手写代码了”"
+  },
+  {
+    "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
+    "source": "QbitAI",
+    "date": "2026-12-22T23:38:47+00:00",
+    "url": "https://www.qbitai.com/2026/12/518892.html",
+    "summary": "目标将入轨成本打下99%"
+  },
+  {
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "source": "OpenAI",
+    "date": "2026-12-22T19:00:00+00:00",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+  },
+  {
+    "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
+    "source": "QbitAI",
+    "date": "2026-12-22T14:06:26+00:00",
+    "url": "https://www.qbitai.com/2026/12/518871.html",
+    "summary": "允悲！"
+  },
+  {
+    "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+    "source": "QbitAI",
+    "date": "2026-12-22T12:54:47+00:00",
+    "url": "https://www.qbitai.com/2026/12/518852.html",
+    "summary": ""
+  },
+  {
+    "title": "An update on OpenAI’s approach to safety cases",
+    "source": "OpenAI",
+    "date": "2026-12-22T12:00:00+00:00",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
+  },
+  {
+    "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
+    "source": "QbitAI",
+    "date": "2026-12-22T11:40:54+00:00",
+    "url": "https://www.qbitai.com/2026/12/518834.html",
+    "summary": "WALL-B具身通用模型撑起复杂任务"
+  },
+  {
+    "title": "AI in science: 5 existential questions, answered",
+    "source": "MIT Technology Review",
+    "date": "2026-12-22T10:00:00+00:00",
+    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…"
+  },
+  {
+    "title": "腾势Z9S预售，迪迪虾也要上车了",
+    "source": "QbitAI",
+    "date": "2026-12-22T09:50:34+00:00",
+    "url": "https://www.qbitai.com/2026/12/518830.html",
+    "summary": "纯电续航1100km"
+  },
+  {
+    "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+    "source": "QbitAI",
+    "date": "2026-12-22T06:31:15+00:00",
+    "url": "https://www.qbitai.com/2026/12/518786.html",
+    "summary": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据"
+  },
+  {
+    "title": "5系报价跌破23万？！宝马降价降出热搜了",
+    "source": "QbitAI",
+    "date": "2026-12-22T06:18:37+00:00",
+    "url": "https://www.qbitai.com/2026/12/518770.html",
+    "summary": "宝马紧急回应"
+  },
+  {
     "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
     "source": "QbitAI",
     "date": "2026-12-22T05:49:31+00:00",
@@ -68,6 +152,13 @@
     "date": "2026-12-22T00:34:48+00:00",
     "url": "https://www.qbitai.com/2026/12/518477.html",
     "summary": "圣诞额度最高翻倍"
+  },
+  {
+    "title": "Opening an OpenAI Office in Canada",
+    "source": "OpenAI",
+    "date": "2026-12-22T00:00:00+00:00",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
   },
   {
     "title": "Why biologists sense an AI reckoning ahead",
