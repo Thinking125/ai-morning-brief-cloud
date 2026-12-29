@@ -1,5 +1,82 @@
 [
   {
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "source": "Google AI",
+    "date": "2026-12-28T16:00:00+00:00",
+    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product"
+  },
+  {
+    "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+    "source": "QbitAI",
+    "date": "2026-12-28T07:32:44+00:00",
+    "url": "https://www.qbitai.com/2026/12/519945.html",
+    "summary": "巨头集体拉闸"
+  },
+  {
+    "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+    "source": "QbitAI",
+    "date": "2026-12-28T07:02:16+00:00",
+    "url": "https://www.qbitai.com/2026/12/519915.html",
+    "summary": "成本节省率最高达66.5%"
+  },
+  {
+    "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+    "source": "QbitAI",
+    "date": "2026-12-28T05:51:57+00:00",
+    "url": "https://www.qbitai.com/2026/12/519897.html",
+    "summary": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。"
+  },
+  {
+    "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+    "source": "QbitAI",
+    "date": "2026-12-28T03:59:39+00:00",
+    "url": "https://www.qbitai.com/2026/12/519893.html",
+    "summary": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。"
+  },
+  {
+    "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+    "source": "QbitAI",
+    "date": "2026-12-28T02:58:09+00:00",
+    "url": "https://www.qbitai.com/2026/12/519889.html",
+    "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。"
+  },
+  {
+    "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+    "source": "QbitAI",
+    "date": "2026-12-28T00:37:34+00:00",
+    "url": "https://www.qbitai.com/2026/12/519877.html",
+    "summary": "6天时间，从弱BSD干到强BSD"
+  },
+  {
+    "title": "给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！",
+    "source": "QbitAI",
+    "date": "2026-12-27T11:16:52+00:00",
+    "url": "https://www.qbitai.com/2026/12/519851.html",
+    "summary": ""
+  },
+  {
+    "title": "谷歌70条AI使用技巧火了！有人靠一招年省2800元",
+    "source": "QbitAI",
+    "date": "2026-12-27T11:06:33+00:00",
+    "url": "https://www.qbitai.com/2026/12/519825.html",
+    "summary": ""
+  },
+  {
+    "title": "中国药企正在探索的肾病方向，被Claude科研猜想曝光了",
+    "source": "QbitAI",
+    "date": "2026-12-27T11:05:09+00:00",
+    "url": "https://www.qbitai.com/2026/12/519838.html",
+    "summary": "7款在研，1款上市，搭建肾病新药矩阵"
+  },
+  {
+    "title": "刚刚，AI解决马桶水溅屁股难题",
+    "source": "QbitAI",
+    "date": "2026-12-27T10:55:06+00:00",
+    "url": "https://www.qbitai.com/2026/12/519809.html",
+    "summary": ""
+  },
+  {
     "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
     "source": "QbitAI",
     "date": "2026-12-27T04:35:02+00:00",
